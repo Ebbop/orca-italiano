@@ -1230,7 +1230,7 @@
     "sshAuthenticationFailed": "Autenticazione SSH non riuscita",
     "sshNotConnected": "SSH non connesso",
     "sshReconnectionFailed": "Riconnessione SSH non riuscita",
-    "waitForSetupBeforeAgent": "Attendi il completamento della configurazione prima di avviare l’agente"
+    "waitForSetupBeforeAgent": "Attendi prima di avviare l’agente"
    },
    "NewWorkspaceComposerFooter": {
     "create": "Crea"
