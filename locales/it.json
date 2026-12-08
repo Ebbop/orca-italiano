@@ -27237,12 +27237,14 @@
    "catchingUpSessions": "{{indexed}} di {{total}} sessioni ricercabili",
    "checking": "Verifica in corso…",
    "error": "Impossibile verificare lo stato. Nuovo tentativo…",
+   "roots": "Impossibile controllare {{count}} cartelle di sessioni.",
    "roots_many": "Impossibile controllare {{count}} cartelle di sessioni.",
    "roots_one": "Impossibile controllare {{count}} cartella di sessioni.",
    "roots_other": "Impossibile controllare {{count}} cartelle di sessioni.",
    "searchable": "{{sessions}} sessioni · {{messages}} messaggi ricercabili",
    "searchableSessions": "{{sessions}} sessioni ricercabili",
    "unavailable": "La ricerca non è disponibile su questo computer al momento.",
+   "unreadable": "Impossibile leggere {{count}} sessioni; verrà riprovato.",
    "unreadable_many": "Impossibile leggere {{count}} sessioni; verrà riprovato.",
    "unreadable_one": "Impossibile leggere {{count}} sessione; verrà riprovato.",
    "unreadable_other": "Impossibile leggere {{count}} sessioni; verrà riprovato."
@@ -27720,6 +27722,7 @@
     "looking": "Sto guardando…",
     "notArmed": "La prima occhiata arriva alcune ore dopo la tua prima conversazione.",
     "onDescription": "Legge le app e i progetti connessi per suggerire i passi successivi. Sola lettura: non può pubblicare né modificare file.",
+    "suggestions": "{{count}} suggerimenti",
     "suggestions_many": "{{count}} suggerimenti",
     "suggestions_one": "{{count}} suggerimento",
     "suggestions_other": "{{count}} suggerimenti",
@@ -29405,6 +29408,7 @@
  "sourceControl": {
   "actionSaveFailed": "Impossibile salvare questa azione. Prova a salvarla di nuovo in Impostazioni.",
   "branchPicker": {
+   "agentWorking": "Attendi che l’agente abbia finito.",
    "conflict": "Termina o annulla l’operazione di {{operation}} prima di cambiare branch.",
    "copy": "Copia nome del branch",
    "create": "Crea il branch {{name}} da {{branch}}",
