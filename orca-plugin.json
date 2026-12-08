@@ -4,8 +4,8 @@
  "execution": "data",
  "id": "italiano",
  "name": "Italiano",
- "version": "1.4.297",
- "description": "jAI Studio · Spazi di lavoro, agenti e impostazioni di Orca nella tua lingua. 24.620 testi su 24.624 (99.9%), allineato a Orca 1.4.297. Pacchetto della community, non ufficiale.",
+ "version": "1.4.298",
+ "description": "jAI Studio · Spazi di lavoro, agenti e impostazioni di Orca nella tua lingua. 24.618 testi su 24.622 (99.9%), allineato a Orca 1.4.298. Pacchetto della community, non ufficiale.",
  "engines": {
   "orca": ">=1.4.246"
  },
