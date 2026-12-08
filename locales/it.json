@@ -92,6 +92,7 @@
    "saveShort": "Salva",
    "saved": "Account Google salvato",
    "searchDescription": "Salva e seleziona gli account Google agy nativi sull’host di esecuzione.",
+   "selectedAccount": "l’account selezionato",
    "settingsIncomplete": "Scegli un tipo di account Antigravity e inserisci il suo progetto e la sua posizione Google Cloud.",
    "settingsLoadFailed": "Orca non ha potuto caricare le tue impostazioni di accesso ad Antigravity. Riprova.",
    "settingsSaveFailed": "Orca non ha potuto salvare le tue impostazioni di accesso ad Antigravity. Riprova.",
@@ -135,6 +136,9 @@
    },
    "switched": "Passato a {{account}}",
    "switchedDescription": "Le nuove chat lo usano subito. Le chat che stanno eseguendo un turno passano al messaggio successivo.",
+   "terminalAccountFallbackActual": "Antigravity si è aperto su {{account}}",
+   "terminalAccountFallbackCurrent": "Antigravity si è aperto senza cambiare account",
+   "terminalAccountFallbackDescription": "Impossibile usare {{selected}}: {{reason}}",
    "terminalDescription": "Usa gli account salvati di agy. Il cambio si applica alle nuove sessioni di agy.",
    "terminalTitle": "agy nel terminale",
    "title": "Antigravity",
@@ -144,6 +148,13 @@
   "automaticSwitch": {
    "saveFailed": "Impossibile salvare il cambio automatico di account",
    "title": "Cambia account automaticamente"
+  },
+  "automaticSwitchReason": {
+   "allCoolingDown": "Tutti gli account {{agent}} salvati hanno esaurito l’utilizzo. Questa chat continuerà quando uno si azzera.",
+   "allPaused": "{{agent}} ha esaurito l’utilizzo e gli altri account sono in pausa. Riprendine uno nelle Impostazioni per cambiare account.",
+   "historyCannotMove": "{{agent}} ha esaurito l’utilizzo, ma questa chat non può continuare su un altro account. Avvia una nuova chat per usarne uno.",
+   "noOtherAccount": "{{agent}} ha esaurito l’utilizzo. Hai salvato un solo account {{agent}}, quindi non c’è un altro a cui passare.",
+   "notSignedIn": "{{agent}} ha esaurito l’utilizzo. Devi accedere di nuovo agli altri account prima che Orca possa cambiare."
   },
   "claude": {
    "added": "Account aggiunto. Selezionalo per usarlo nel prossimo Claude che avvii.",
@@ -9514,6 +9525,7 @@
      "checkingUpdate": "Controllo aggiornamento…",
      "current": "Aggiornato",
      "devBuildHelp": "Gli aggiornamenti remoti sono disattivati: questo server esegue una build di sviluppo. Aggiornala dal suo checkout dei sorgenti.",
+     "disabledByHostPolicyHelp": "Gli aggiornamenti remoti sono disattivati: l’amministratore di questo server ha disattivato gli aggiornamenti di Orca.",
      "downloading": "Download in corso…",
      "failed": "Aggiornamento non riuscito",
      "headlessServeHelp": "Gli aggiornamenti remoti sono disattivati: questo server esegue orca serve senza un supervisore degli aggiornamenti, quindi non può riavviarsi da solo in una nuova versione. Aggiorna Orca sul server, poi riavvia il suo servizio.",
@@ -16146,6 +16158,9 @@
       "rateLimitResetsUnsupportedWsl_other": "{{count}} reset disponibili · non ancora in WSL",
       "remoteServerLabel": "Server remoto",
       "resetClaudeLimitTitle": "Azzerare il limite di Claude?",
+      "resetDaySuffix": "g",
+      "resetHourSuffix": "h",
+      "resetMinuteSuffix": "m",
       "retryReset": "Riprova",
       "retryResetTooltip": "L’azzeramento non è terminato. Riprova non userà un secondo credito",
       "signedOutAccounts": "Disconnesso",
@@ -18443,6 +18458,7 @@
     "policyBlocked": "Questo aggiornamento del server non è consentito dalla politica di aggiornamento attuale.",
     "reconnectTimeout": "Il server non si è riconnesso con la versione aggiornata.",
     "requestedVersionUnavailable": "L’aggiornatore del server non ha offerto la versione di Orca richiesta.",
+    "serverPolicyBlocked": "I criteri dell’amministratore di questo server non consentono questo aggiornamento.",
     "updateUnavailable": "Il server non ha segnalato alcun aggiornamento disponibile.",
     "updaterTimeout": "Tempo scaduto in attesa dell’aggiornatore del server.",
     "versionMismatch": "L’aggiornamento del server scaricato è cambiato prima dell’installazione. Controlla di nuovo prima di riprovare."
@@ -21628,6 +21644,7 @@
    "remove": "Rimuovi dalla cronologia",
    "removeShort": "Rimuovi",
    "search": "Cerca nella cronologia",
+   "showMore": "Mostra altro ({{count}} rimanenti)",
    "title": "Cronologia",
    "today": "Oggi",
    "yesterday": "Ieri"
@@ -21645,6 +21662,7 @@
   },
   "newTab": {
    "checks": {
+    "canceled": "Controlli annullati",
     "failing": "Controlli falliti",
     "passing": "Controlli superati",
     "pending": "Controlli in sospeso"
@@ -22573,6 +22591,7 @@
     "automationCreated": "Automazione creata",
     "automationUpdated": "Automazione aggiornata",
     "count": "{{count}} aggiornamenti",
+    "importDone": "Importazione completata",
     "memoryUpdated": "Memoria aggiornata",
     "ran": "Eseguito",
     "toolAdded": "Strumento aggiunto",
@@ -22734,6 +22753,7 @@
     "removeImagesToSend": "Non è stato possibile recuperare alcune immagini. Rimuovile per inviare.",
     "retryChats": "Riprova",
     "retrySkills": "Riprova",
+    "retryUpload": "Riprova il caricamento",
     "searchModels": "Cerca modelli…",
     "send": "Invia",
     "sentNotConfirmed": "Inviato all’agente — non confermato",
@@ -22760,8 +22780,11 @@
     "toggleOption": "Attiva/disattiva {{value0}}",
     "tooManyAttachments": "Allega al massimo {{value0}} file alla volta.",
     "tooManySkills": "Il messaggio non è stato inviato a {{agent}}. Seleziona al massimo {{limit}} file skill e riprova.",
+    "uploadFailed": "Caricamento non riuscito",
     "uploadingFile": "Caricamento di {{name}}…",
+    "uploadingLabel": "Caricamento",
     "viewAttachment": "Visualizza immagine",
+    "waitingForUpload": "In attesa della fine del caricamento…",
     "workspaceAttachmentMismatch": "I file possono essere allegati solo al loro spazio di lavoro di origine.",
     "worktreeNotReady": "Worktree non pronto — riprova tra un momento."
    },
@@ -24099,6 +24122,8 @@
     "backAt": "Di nuovo alle {{time}}",
     "backOn": "Di nuovo {{time}}",
     "cancelAt": "Non continuare alle {{time}}",
+    "continueAutomatically": "Continua automaticamente",
+    "continuesAt": "Continua alle {{time}}",
     "copyError": "Copia errore",
     "copyFailed": "Impossibile copiare l’errore.",
     "copyTruncated": "Il testo copiato è stato abbreviato a {{count}} caratteri.",
@@ -24107,6 +24132,8 @@
     "handOffPreparing": "Preparazione del passaggio…",
     "hideDetails": "Nascondi dettagli",
     "more": "Altre azioni",
+    "resumeOnReset": "Riprendi quando l’utilizzo si azzera",
+    "resumeOnResetAt": "Riprendi quando l’utilizzo si azzera ({{time}})",
     "settingsMenu": "Impostazioni di continuazione automatica…",
     "showDetails": "Mostra dettagli",
     "srSummary": "{{sentence}} {{status}}",
@@ -24124,6 +24151,8 @@
     "statusUnnamedAccountOutOfQuota": "Quell’account ha esaurito la quota fino a {{time}}.",
     "statusUnnamedAccountOutOfQuotaAuto": "Quell’account ha esaurito la quota fino a {{time}}. Orca continuerà questa chat alle {{autoTime}}.",
     "switchAccount": "Cambia account",
+    "switchAccountsAutomatically": "Cambia account automaticamente",
+    "switchingAutomatically": "Cambio automatico di account in corso",
     "titleCanContinueNow": "{{agent}} può continuare ora",
     "titleIsBack": "{{agent}} è tornato",
     "titleLimitHit": "Limite di {{agent}} raggiunto",
@@ -24134,6 +24163,7 @@
    },
    "usageLimitAutoContinue": {
     "cancelFailed": "Impossibile annullare la ripresa automatica. Riprova.",
+    "resumeFailed": "Impossibile riattivare la ripresa automatica. Riprova.",
     "scheduled": "Orca continuerà questa chat alle {{time}}."
    },
    "userMessage": {
@@ -24624,6 +24654,7 @@
     "turnDiffsSearchEdits": "modifiche",
     "turnDiffsTitle": "Diff dei turni",
     "usageLimitContinueCopy": "Orca invia \"Continue where you left off.\" quando il limite si azzera. Vale per tutte le chat con un orario di azzeramento noto.",
+    "usageLimitContinueForcedBySwitching": "Sempre attiva quando è attivo Cambia account automaticamente.",
     "usageLimitContinueSearchLimit": "limite di utilizzo",
     "usageLimitContinueSearchReset": "azzeramento",
     "usageLimitContinueTitle": "Continua automaticamente le chat quando un limite di utilizzo si azzera",
@@ -25411,7 +25442,8 @@
      "uncommittedFiles_many": "{{count}} file non committati",
      "uncommittedFiles_one": "{{count}} file non committato",
      "uncommittedFiles_other": "{{count}} file non committati",
-     "unreachable": "Impossibile raggiungere {{host}}. Riconnettiti per eliminare, oppure rimuovilo da Orca."
+     "unreachable": "Impossibile raggiungere {{host}}. Riconnettiti per eliminare, oppure rimuovilo da Orca.",
+     "unreachableReconnectOnly": "Impossibile raggiungere {{host}}. Riconnettiti per eliminare."
     },
     "runCard": {
      "dismiss": "Ignora",
@@ -29401,6 +29433,7 @@
    "includedSummary": "{{included}} repository su {{total}} inclusi",
    "loadingDiff": "Caricamento del diff...",
    "noPr": "Nessuna PR",
+   "otherReposUnreadable": "Impossibile leggere gli altri repository di questa cartella attività: {{reason}}",
    "prCountSummary": "{{open}}/{{total}} PR",
    "prPopoverTitle": "Pull request",
    "prRefreshFailed": "Impossibile aggiornare lo stato delle pull request.",
@@ -29409,7 +29442,9 @@
    "pushed": "Push di {{name}} su {{remote}} ({{branch}}) eseguito",
    "refresh": "Aggiorna repository",
    "refreshPrs": "Aggiorna pull request",
-   "stageAllAndCommit": "Aggiungi tutto allo staging e fai commit"
+   "stageAllAndCommit": "Aggiungi tutto allo staging e fai commit",
+   "statusReadFailed": "Impossibile leggere i repository di questa cartella attività. Commit e push sono disattivati finché un aggiornamento non riesce.",
+   "updateHost": "Aggiorna Orca su {{host}} (e sul computer tramite cui lo raggiungi) per vedere qui tutti i repository di questa cartella attività"
   },
   "projectSecrets": {
    "attentionTitle": "{{count}} segreti richiesti richiedono attenzione",
@@ -29517,6 +29552,7 @@
     "antigravityNoFinalResult": "Antigravity non ha restituito alcun risultato finale.",
     "chatNameAgentUnsupported": "Scegli un agente supportato per la generazione dei nomi delle chat in Impostazioni -> Chat -> Nomi delle chat. Agenti supportati: {{agents}}, oppure \"Comando personalizzato\".",
     "chatNameCustomCommandEmpty": "Il comando personalizzato è vuoto. Aggiungine uno in Impostazioni -> Chat -> Nomi delle chat.",
+    "claudeCliCannotRunToolFree": "Claude Code va aggiornato.",
     "cliFailed": "Il comando CLI di {{label}} non è riuscito con codice {{exitCode}}.",
     "cliFailedWithDetail": "Il comando CLI di {{label}} non è riuscito con codice {{exitCode}}: {{detail}}",
     "cliTerminated": "Il comando CLI di {{label}} è stato interrotto prima di terminare.",
@@ -29859,6 +29895,9 @@
    "failed": "Impossibile attivare la sincronizzazione del tema di Claude Code",
    "failedDescription": "Attivala nelle Impostazioni.",
    "title": "Allineare Claude Code al tema di Orca?"
+  },
+  "codexRestart": {
+   "sharedWindowsHistory": "Orca non può riavviare Codex in sicurezza con la cronologia condivisa su Windows. Prova di nuovo Riavvia o apri un nuovo riquadro Codex sull’account selezionato."
   },
   "codexSharedServerBanner": {
    "body": "Le sessioni potrebbero terminare inaspettatamente e lo stato dell’agente potrebbe essere errato.",
