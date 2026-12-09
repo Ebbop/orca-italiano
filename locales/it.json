@@ -1136,6 +1136,18 @@
     "failedSome_many": "Impossibile riprendere {{count}} su {{total}}",
     "failedSome_one": "Impossibile riprendere {{count}} su {{total}}",
     "failedSome_other": "Impossibile riprendere {{count}} su {{total}}",
+    "groupNeedsYou": "Hanno bisogno di te · {{count}}",
+    "groupNeedsYou_many": "Hanno bisogno di te · {{count}}",
+    "groupNeedsYou_one": "Ha bisogno di te · {{count}}",
+    "groupNeedsYou_other": "Hanno bisogno di te · {{count}}",
+    "groupResuming": "In ripresa · {{count}}",
+    "groupResuming_many": "In ripresa · {{count}}",
+    "groupResuming_one": "In ripresa · {{count}}",
+    "groupResuming_other": "In ripresa · {{count}}",
+    "groupStopped": "Interrotte · {{count}}",
+    "groupStopped_many": "Interrotte · {{count}}",
+    "groupStopped_one": "Interrotta · {{count}}",
+    "groupStopped_other": "Interrotte · {{count}}",
     "listLabel": "Chat",
     "needYou": "{{count}} hanno bisogno di te",
     "needYou_many": "{{count}} hanno bisogno di te",
@@ -2873,15 +2885,8 @@
       "fc63f336aa": "{{value0}} di {{value1}}"
      },
      "BrowserImportHintButton": {
-      "02e89014c5": "Importati {{value0}} cookie da {{value1}}{{value2}}.",
       "05e675fe96": "Nascondi suggerimento",
-      "0c6d254eca": "Da {{value0}}",
-      "244266c122": "Importa…",
-      "4f5ffaa6a1": "Importa dati del browser",
-      "77351d22f5": "Impostazioni browser",
-      "d40d584769": "Importati {{value0}} cookie dal file.",
-      "e0e125e074": "Da file…",
-      "e52a955e6f": "Puoi trovarlo sempre in Impostazioni > Browser."
+      "4f5ffaa6a1": "Importa dati del browser"
      },
      "BrowserMobileDriverOverlay": {
       "20539eca03": "Il telefono sta guidando questo browser",
@@ -8290,14 +8295,8 @@
     },
     "BrowserProfileRow": {
      "796d846483": "Nessun cookie importato",
-     "80bffd32bf": "Importa cookie",
      "8e636cae25": "Profilo \"{{value0}}\" rimosso.",
-     "a3f8c2d1e0b4": "Importati {{value0}} cookie da {{value1}} ({{value2}}) in {{value3}}.",
-     "b4c167764d": "Importati {{value0}} cookie dal file in {{value1}}.",
-     "b4e9d3f2a1c5": "Importati {{value0}} cookie da {{value1}} in {{value2}}.",
-     "bd7d68f138": "Da file…",
      "c29648fe5b": "Attivo",
-     "c5a273a809": "Da {{value0}}",
      "removeFailed": "Impossibile rimuovere il profilo \"{{value0}}\".",
      "removeProfile": "Rimuovi profilo"
     },
@@ -8336,15 +8335,11 @@
      "0462565413": "Reimporta",
      "112f70adc4": "Ultima importazione da {{value0}}",
      "2ccfc9cff8": "Importa",
-     "2ea4617e3a": "Importati {{value0}} cookie da {{value1}}{{value2}}.",
      "4451b3c0a6": "Installa la skill di uso del browser",
-     "4ab048c0b8": "Da file…",
      "507fdae102": "Uso del browser da parte degli agenti",
-     "5301857d88": "Da {{value0}}",
      "67d9a53f47": "Gestisci i profili per login separati",
      "68ea76eb71": "Installa lo skill Browser Use in modo che gli agenti possano operare il browser di Orca.",
      "72d4815523": "Porta i tuoi login esistenti in Orca in modo che gli agenti possano raggiungere pagine autenticate. Importa nel profilo predefinito.",
-     "8f2675c2f3": "Importati {{value0}} cookie dal file.",
      "96b91c6349": "Lascia che i coding agent controllino questo browser con i tuoi login.",
      "af8c83ed61": "Importa cookie da Chrome, Edge o altri browser in modo che gli agenti possano riutilizzare i tuoi login.",
      "b3e79d1c51": "Importa cookie del browser",
@@ -9412,7 +9407,9 @@
      "cancel": "Annulla",
      "defaultRuntime": "Predefinito ({{value0}})",
      "distroMissing": "{{value0}} non è installata in WSL. Scegli una distro installata oppure passa questo progetto a Windows.",
+     "distroMissingUnnamed": "La distro WSL di questo progetto non è installata. Scegli una distro installata oppure passa questo progetto a Windows.",
      "distroRequired": "Scegli una distro WSL oppure passa questo progetto a Windows.",
+     "followsGlobalDefault": "Questo progetto segue l’impostazione predefinita in Impostazioni > Runtime del progetto.",
      "inheritedWindows": "Nessun override del progetto. Le impostazioni generali selezionano Windows.",
      "inheritedWsl": "Nessun override del progetto. Le impostazioni generali selezionano {{value0}} tramite WSL.",
      "liveTerminalPlural": "{{count}} terminali attivi",
@@ -16606,6 +16603,7 @@
       "cliTag": "(CLI)",
       "e518f544b1": "Nessun agente rilevato",
       "ec2adf093e": "Avvia {{value0}} in un nuovo terminale",
+      "hostChecking": "Controllo di questo host…",
       "startChat": "Avvia una chat con {{value0}}",
       "terminalListFailed": "Impossibile elencare gli agenti dei terminali per questo spazio di lavoro",
       "terminalListNeedsServerUpdate": "Aggiorna Orca su questo server per elencare gli agenti dei terminali"
@@ -17003,7 +17001,8 @@
       "sessionUnavailable": "Orca non è riuscito a ricollegarsi alla sessione terminale di questo riquadro sull’host. Apri un nuovo terminale per continuare.",
       "sourceRestoring": "Riconnessione di questo terminale in corso — il suo output viene ristabilito. La sessione è ancora in esecuzione.",
       "terminalProcessLimit": "Il sistema non può avviare un altro processo di terminale. Chiudi i terminali inutilizzati o termina i processi non necessari, poi riprova.",
-      "title": "Problema del terminale"
+      "title": "Problema del terminale",
+      "wslBridgeDistroMissing": "I file di questo progetto sono in quella distro. Se l’hai rimossa, reinstallala o importala, oppure rimuovi il progetto da Orca."
      },
      "TerminalLinkActionPopover": {
       "copied": "Copiato",
@@ -17340,7 +17339,6 @@
      "WorkspaceCleanupDialog": {
       "3828408538": "Rimuovi {{value0}}",
       "0e2d235c63": "Scansione dello spazio di lavoro pronta",
-      "191f0bc98e": "Chiudi",
       "47123d0108": "Raccolta informazioni sullo spazio di lavoro. Puoi chiudere e tornare più tardi.",
       "4a35c08764": "Rivedi",
       "662b8ec3f8": "Scansione di pulizia degli spazi di lavoro non riuscita",
@@ -17880,6 +17878,11 @@
    },
    "executionHostFacts": {
     "hostUnresolvedWithheld": "Orca non può ancora stabilire quale host possiede questo spazio di lavoro.",
+    "relayedWslHostMachine": "il computer su cui è in esecuzione",
+    "relayedWslHostMachineOffline": "Orca su {{machine}} non è connesso. Riconnettiti, poi riprova.",
+    "relayedWslHostNeedsUpdate": "Aggiorna Orca in questo host WSL su {{machine}} per avviarci agenti da qui.",
+    "relayedWslHostStopped": "Questo host WSL è fermo. Avvialo in Orca su {{machine}}, poi riprova.",
+    "relayedWslHostUnreachable": "{{machine}} non riesce a raggiungere questo host WSL al momento. Se è fermo, avvialo in Orca su {{machine}}, poi riprova.",
     "runtimePlatformUpdate": "Questo server Orca non comunica il suo sistema operativo. Aggiorna il server per avviarvi gli agenti.",
     "runtimePlatformWithheld": "Il server Orca non ha ancora comunicato il suo sistema operativo. Riconnettiti e riprova.",
     "sshPlatformWithheld": "L’host SSH non ha ancora comunicato il suo sistema operativo. Connettiti e riprova."
@@ -21647,7 +21650,7 @@
    "confirmDescription": "Verrai disconnesso da Google nel browser di Orca per questo profilo. Gli altri siti restano connessi.",
    "confirmTitle": "Cancellare i cookie di Google da {{profile}}?",
    "empty": "Nessun cookie di Google da cancellare in {{profile}}.",
-   "explanation": "Google lega gli accessi al browser in cui sono stati effettuati, quindi Orca non importa i cookie di Google da altri browser. Se Google resta sull’account sbagliato o continua a disconnetterti, cancella i cookie di Google dal profilo attivo, poi accedi di nuovo a Google in Orca. Gli altri siti restano connessi.",
+   "explanationUpdated": "Orca importa i cookie di sessione di Google e salta i cookie di integrità legati al dispositivo. Se Google resta sull’account sbagliato o continua a disconnetterti, cancella i cookie di Google dal profilo attivo, poi accedi di nuovo. Gli altri siti restano connessi.",
    "fe3f6e1721": "Cookie di Google",
    "remaining": "Alcuni cookie di Google non sono stati rimossi da {{profile}}. Riprova.",
    "signInKeyword": "accesso",
@@ -21692,6 +21695,51 @@
    "yesterday": "Ieri"
   },
   "import": {
+   "actionShort": "Importa",
+   "cancel": "Annulla",
+   "category": {
+    "cookies": "Cookie",
+    "extensions": "Estensioni",
+    "history": "Cronologia di navigazione",
+    "passwords": "Password salvate"
+   },
+   "chromiumOnly": "Solo browser Chromium",
+   "closeBrowserHint": "Chiudi completamente {{browser}} prima di importare",
+   "completeSubtitle": "Riepilogo per {{browser}}",
+   "completeSubtitleGeneric": "Controlla i risultati dell’importazione qui sotto",
+   "completeTitle": "Importazione completata",
+   "cookieWarning": {
+    "partitionSkipped": "{{count}} cookie avevano partizioni del sito illeggibili.",
+    "undecryptable": "Impossibile decifrare {{count}} cookie. Prova a chiudere il browser o a importare un file di cookie.",
+    "writeRejected": "Impossibile scrivere {{count}} cookie nella sessione."
+   },
+   "detectingBrowsers": "Ricerca dei browser installati…",
+   "done": "Fine",
+   "fileImported": "{{count}} cookie importati dal file.",
+   "fromFile": "File di cookie…",
+   "fromLabel": "Da",
+   "importing": "Importazione…",
+   "localProfilesOnly": "Solo profili locali",
+   "menuItem": "Importa dati del browser…",
+   "noBrowsers": "Nessun browser supportato trovato su questo dispositivo.",
+   "remoteCookiesOnlyHint": "I cookie vengono importati in {{host}}. Password, cronologia ed estensioni valgono solo per i profili locali.",
+   "result": {
+    "cookiesCount": "{{count}} cookie importati",
+    "extensionsAlready": "{{count}} già installate",
+    "extensionsCount": "{{count}} installate",
+    "historyCount": "{{count}} pagine importate",
+    "passwordsCount": "{{count}} password aggiunte"
+   },
+   "retry": "Riprova",
+   "sshDestinationHint": "I cookie vengono importati in {{host}}; password, cronologia ed estensioni vengono salvate su questo dispositivo.",
+   "status": {
+    "error": "Non riuscito",
+    "success": "Importato",
+    "warning": "Importato con avvisi"
+   },
+   "submit": "Importa",
+   "subtitle": "Scegli i dati da trasferire nel browser integrato",
+   "title": "Importa dal tuo browser",
    "unavailableInWeb": "L’importazione dei dati del browser non è disponibile nel client web."
   },
   "loadStall": {
@@ -24750,16 +24798,17 @@
     "workspaceCleanup": {
      "custom": "Personalizzata",
      "description": "Regole solo per {{name}}. «Usa globali» segue Impostazioni / Pulizia degli spazi di lavoro.",
-     "globalDefault": "Predefinito globale: {{rules}}",
+     "dialogRuleTitle": "regole di pulizia per {{name}}",
+     "followingGlobal": "Segue le regole globali: {{rules}}.",
      "keywordCleanup": "pulizia",
      "keywordDelete": "elimina",
      "keywordMerged": "unito",
      "off": "Disattivata",
+     "paused": "La pulizia automatica è in pausa per {{name}}.",
      "rules": "Regole di pulizia",
      "rulesDescription": "Quali regole di pulizia degli spazi di lavoro si applicano a questo progetto.",
      "title": "Pulizia degli spazi di lavoro",
-     "useGlobal": "Usa globali",
-     "usingGlobal": "Uso le globali: {{rules}}"
+     "useGlobal": "Usa globali"
     }
    },
    "repositoryHooks": {
@@ -25075,6 +25124,7 @@
      "botWorkspace": "Spazio di lavoro di un bot",
      "inactive": "Inattivo",
      "merged": "Unito",
+     "mergedNumber": "{{label}} · #{{number}}",
      "orchestrationWorker": "Worker di orchestrazione",
      "unchanged": "Invariato"
     },
@@ -25089,19 +25139,24 @@
      "days": "giorni",
      "delete": "Elimina",
      "deleteDescription": "L’eliminazione rimuove lo spazio di lavoro e la sua cartella.",
-     "hideMatches": "Nascondi",
+     "dryRunNote": "Solo simulazione. Niente viene eliminato finché non attivi questa regola.",
      "inactiveDescription": "Nessuna attività da {{count}} giorni.",
      "inactiveDescription_many": "Nessuna attività da {{count}} giorni.",
      "inactiveDescription_one": "Nessuna attività da 1 giorno.",
      "inactiveDescription_other": "Nessuna attività da {{count}} giorni.",
      "inactiveFor": "Inattivo da",
-     "matchesCount": "Corrisponde ora a {{count}} spazi di lavoro",
-     "matchesCount_many": "Corrisponde ora a {{count}} spazi di lavoro",
-     "matchesCount_one": "Corrisponde ora a 1 spazio di lavoro",
-     "matchesCount_other": "Corrisponde ora a {{count}} spazi di lavoro",
+     "matchingNow": "{{count}} corrispondenti ora",
+     "matchingNowWithSize": "{{count}} corrispondenti ora · {{size}}",
+     "nextRunNote": "Verranno rimossi alla prossima esecuzione della pulizia.",
+     "previewEmpty": "Al momento nessuno spazio di lavoro corrisponde a questa regola.",
+     "previewMatches": "Anteprima delle corrispondenze",
+     "previewRuleAria": "Anteprima di {{rule}}",
      "recommended": "Consigliata",
-     "showMatches": "Mostra",
-     "then": "Poi"
+     "then": "Poi",
+     "workspaceCount": "{{count}} spazi di lavoro",
+     "workspaceCountHide": "{{count}} spazi di lavoro · Nascondi",
+     "workspaceCountWithSize": "{{count}} spazi di lavoro · {{size}}",
+     "workspaceCountWithSizeHide": "{{count}} spazi di lavoro · {{size}} · Nascondi"
     },
     "rulesLoadFailed": "Impossibile caricare le regole di pulizia di questo host: {{error}}",
     "runFailed": "Impossibile eseguire la pulizia.",
@@ -25343,6 +25398,7 @@
       "unpushed": "Commit non pushati"
      },
      "gitNotChecked": "Non controllato",
+     "gitNotCheckedOffline": "Non controllato (host offline)",
      "host": "Host",
      "idleMinDays": "Inattivo da almeno",
      "idleSignal": {
@@ -25429,6 +25485,9 @@
      "sortAscending": "crescente",
      "sortBy": "Ordina per",
      "sortDescending": "decrescente",
+     "sortedBy": "Ordinati per {{field}}",
+     "sortedByOldestActivity": "Ordinati per attività meno recente",
+     "sortedByRecentActivity": "Ordinati per attività recente",
      "stopIgnoring": "Smetti di ignorare",
      "stopIgnoringNamed": "Smetti di ignorare {{value0}}",
      "ticket": {
@@ -25491,17 +25550,25 @@
     "review": {
      "checking": "Controllo delle modifiche",
      "refresh": "Aggiorna",
+     "scannedHoursAgo": "Analizzato {{count}} h fa",
+     "scannedJustNow": "Analizzato proprio ora",
+     "scannedMinutesAgo": "Analizzato {{count}} min fa",
+     "scannedSecondsAgo": "Analizzato {{count}} s fa",
+     "scannedWithSelections": "{{freshness}} · selezioni mantenute",
      "title": "Rivedi spazi di lavoro",
      "updatesAvailable": "Aggiornamenti disponibili. Aggiorna"
     },
     "row": {
+     "activityUnknownShort": "Sconosciuta",
      "couldntCheck": "Impossibile controllare le modifiche",
+     "lastActiveLabel": "Ultima attività",
+     "lastActiveUnknownGitError": "Sconosciuta · Stato di Git non disponibile",
+     "lastActiveUnknownUnreachable": "Sconosciuta · Host remoto {{host}} irraggiungibile",
      "mainCheckout": "Impossibile eliminare il checkout principale del progetto.",
      "notGit": "Non è uno spazio di lavoro git. Rimuovi invece il progetto da Orca.",
      "projectOnHost": "{{project}} · {{host}}",
      "reviewLabel": "Revisione",
      "signalsLabel": "Segnali",
-     "sizeLabel": "Dimensione",
      "statusLabel": "Stato",
      "uncommittedFiles": "{{count}} file non committati",
      "uncommittedFiles_many": "{{count}} file non committati",
@@ -28011,6 +28078,7 @@
     "importCsv": "Da un file CSV…",
     "importDuplicates": "{{count}} già salvate",
     "importFailed": "Impossibile importare le password",
+    "importFromBrowser": "Da un altro browser…",
     "importInvalid": "{{count}} righe illeggibili",
     "importInvalid_many": "{{count}} righe illeggibili",
     "importInvalid_one": "{{count}} riga illeggibile",
