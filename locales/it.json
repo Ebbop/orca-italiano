@@ -16789,6 +16789,7 @@
       "rateLimitResetsAvailable_other": "{{count}} reset del rate limit disponibili",
       "remoteOwnerManagedByDesktop": "Gli account di {{server}} sono gestiti dal desktop che lo ospita.",
       "remoteOwnerNoUsage": "Utilizzo non disponibile — {{server}} non riporta l’utilizzo. Aggiorna Orca su quell’host.",
+      "remoteOwnerNotConfigured": "Non configurato",
       "remoteOwnerSignInSavedHere": "Il suo accesso è salvato solo su questo computer.",
       "remoteOwnerUnreachable": "Utilizzo non disponibile — impossibile raggiungere {{server}}",
       "unsupportedOwner": "Utilizzo non disponibile per {{server}}",
