@@ -20544,6 +20544,7 @@
    },
    "connect": {
     "note": "Il browser apre l’accesso a Google. Il tuo accesso a Google resta su questo computer.",
+    "noteOnHost": "Il tuo browser apre l’accesso a Google. Il tuo accesso a Google resta su {{host}}.",
     "title": "Accedi per connettere",
     "titleAccount": "Accedi per connettere {{email}}",
     "warning": "Google mostrerà un avviso perché questa app è tua e nuovissima. Scegli Avanzate, poi Vai a Orca, e seleziona ogni casella nella schermata successiva."
