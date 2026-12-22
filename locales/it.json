@@ -175,7 +175,7 @@
   "automaticSwitchReason": {
    "allCoolingDown": "Tutti gli account {{agent}} salvati hanno esaurito l’utilizzo. Questa chat continuerà quando uno si azzera.",
    "allCoolingDownModel": "Tutti gli account {{agent}} salvati hanno esaurito l’utilizzo di {{model}}. Questa chat continuerà quando uno si azzererà.",
-   "allCoolingDownUnnamedModel": "Tutti gli account {{agent}} salvati hanno esaurito l’utilizzo di questo modello. Questa chat continuerà quando uno si azzererà.",
+   "allCoolingDownUnnamedModel": "Tutti gli account {{agent}} salvati hanno esaurito l'utilizzo di questo modello. Questa chat continuerà quando uno si azzererà.",
    "allPaused": "{{agent}} ha esaurito l’utilizzo e gli altri account sono in pausa. Riprendine uno nelle Impostazioni per cambiare account.",
    "couldNotCheck": "Impossibile controllare gli altri account {{agent}}, quindi questa chat resta su questo.",
    "historyCannotMove": "{{agent}} ha esaurito l’utilizzo, ma questa chat non può continuare su un altro account. Avvia una nuova chat per usarne uno.",
@@ -23553,6 +23553,7 @@
    "localSshDetail": "Usa la rete di questo dispositivo, non {{value0}}.",
    "localSshTitle": "Navigazione da questo dispositivo",
    "localTooltip": "Navigazione da questo dispositivo, non da {{value0}}",
+   "routedDetail": "Il traffico di rete e il DNS passano attraverso {{value0}}.",
    "routedTooltip": "Navigazione tramite {{value0}}",
    "settingsLink": "Impostazioni di instradamento",
    "useHost": "Usa {{value0}}"
@@ -29922,6 +29923,7 @@
   },
   "artifacts": {
    "hostReadFailed": "Impossibile caricare da {{host}} le impostazioni di pubblicazione degli artifact.",
+   "hostUnsupported": "Per pubblicare gli artifact, {{host}} richiede una versione più recente di Orca. Aggiorna Orca su {{host}}.",
    "teamDisabled": "La condivisione degli artefatti è disattivata dal tuo team."
   },
   "automaticUpdates": {
@@ -31390,7 +31392,8 @@
    "results": "Risultati della ricerca nelle impostazioni"
   },
   "shareSkills": {
-   "hostReadFailed": "Impossibile caricare le impostazioni di pubblicazione delle skill da {{host}}."
+   "hostReadFailed": "Impossibile caricare le impostazioni di pubblicazione delle skill da {{host}}.",
+   "hostUnsupported": "Per condividere le skill, {{host}} richiede una versione più recente di Orca. Aggiorna Orca su {{host}}."
   },
   "sharedLinks": {
    "bots": "Bot",
