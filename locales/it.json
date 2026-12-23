@@ -22765,10 +22765,6 @@
    "lookedYesterday": "Controllato ieri {{time}}",
    "lookingShort": "Sto dando un’occhiata",
    "newCount": "{{count}} nuovi",
-   "newSuggestions": "{{count}} nuovi suggerimenti · fai clic per vederli",
-   "newSuggestions_many": "{{count}} nuovi suggerimenti · clicca per vederli",
-   "newSuggestions_one": "{{count}} nuovo suggerimento · clicca per vederlo",
-   "newSuggestions_other": "{{count}} nuovi suggerimenti · clicca per vederli",
    "start": "Avvia",
    "startFailed": "Quel suggerimento non è più in elenco.",
    "title": "Suggerimenti"
