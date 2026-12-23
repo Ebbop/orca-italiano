@@ -596,6 +596,30 @@
   "veto": "Aggiornamento automatico non disponibile su {{host}}",
   "waiting": "In attesa dei criteri del team"
  },
+ "agentHooks": {
+  "copyPath": "Copia percorso",
+  "copyPaths": "Copia percorsi",
+  "failedDiskFull": "Il disco è pieno.",
+  "failedNotFound": "Orca non ha trovato {{agent}} su questo computer.",
+  "failedPermission": "Orca non ha l’autorizzazione per modificare il <file>file delle impostazioni di {{agent}}</file>.",
+  "failedPermissionMany": "Orca non ha l’autorizzazione per modificare i rispettivi <file>file delle impostazioni</file>.",
+  "failedRead": "Orca non è riuscito a leggere il <file>file delle impostazioni di {{agent}}</file>.",
+  "failedReadMany": "Orca non è riuscito a leggere i rispettivi <file>file delle impostazioni</file>.",
+  "failedSave": "Orca non è riuscito a salvare le tue impostazioni.",
+  "failedVersion": "Questa versione di {{agent}} non supporta lo stato in tempo reale.",
+  "gotIt": "Ho capito",
+  "liveStatusFailedBody": "Correggi l’errore di sintassi nel <file>file delle impostazioni di {{agent}}</file>, poi riprova.",
+  "liveStatusFailedBodyMany": "Correggi gli errori di sintassi nei rispettivi <file>file delle impostazioni</file>, poi riprova.",
+  "liveStatusFailedTitle": "Impossibile attivare lo stato in tempo reale per {{agent}}",
+  "liveStatusFailedTitleCount": "Impossibile attivare lo stato in tempo reale per {{n}} agenti",
+  "noticeBody": "Orca ha configurato gli hook CLI così puoi vedere quando gli agenti stanno lavorando, aspettano il tuo input o hanno finito.",
+  "noticeSettingsLink": "Impostazioni › Agenti",
+  "noticeTitle": "Lo stato in tempo reale degli agenti è attivo",
+  "removeFailedTitle": "Impossibile rimuovere gli hook CLI per {{agent}}",
+  "removeFailedTitleCount": "Impossibile rimuovere gli hook CLI per {{n}} agenti",
+  "tryAgain": "Riprova",
+  "turnOff": "Disattiva"
+ },
  "agentLaunch": {
   "checkSettings": "Controlla le impostazioni di avvio dell’agente, poi riprova.",
   "connectSsh": "Connettiti all’host SSH di questo spazio di lavoro, poi riprova.",
@@ -2720,15 +2744,12 @@
      "4c22bc9913": "Automazione esterna eliminata.",
      "4d7878402c": "Automazione esterna in coda.",
      "64bdb2304f": "Scegli una programmazione supportata prima di salvare.",
-     "690b94da54": "La prossima volta salteremo questa conferma.",
      "77c2778945": "Automazioni",
      "77c518a34b": "Automazione esterna messa in pausa.",
-     "8a3226f172": "Apri impostazioni",
      "a1bdb57008": "Esecuzione dell’automazione in coda.",
      "b11170a008": "Impossibile salvare l’automazione.",
      "b457436d6a": "Pausa",
      "d207ab4c25": "Inizia da un modello",
-     "d2a01b0b6f": "Puoi cambiarlo nelle Impostazioni.",
      "e1bf9b1512": "Lo spazio di lavoro non è disponibile.",
      "f4612e3f78": "Modifica",
      "fullOutputUnavailable": "Impossibile caricare l’output completo.",
@@ -5750,31 +5771,27 @@
      "use": "Usa indirizzo"
     },
     "DesktopPairingNotificationToast": {
-     "cliBadge": "CLI",
+     "accountPhoneBody": "{{deviceName}} si è connesso usando il tuo account Orca.",
      "cliBody": "Creato dalla riga di comando su questo computer. Revocalo se non hai eseguito <code>orca pair</code>.",
+     "cliManageBody": "Creato dalla riga di comando su questo computer. Se non hai eseguito <code>orca pair</code>, scegli Gestisci.",
      "cliMobileTitle": "Link di abbinamento mobile creato",
      "cliRuntimeTitle": "Link di accesso remoto creato",
      "defaultDeviceName": "Un dispositivo",
      "dismiss": "Chiudi",
-     "localBadge": "Questo computer",
+     "loopbackManageBody": "{{deviceName}} si è connesso da questo computer. Se non te lo aspettavi, scegli Gestisci.",
      "manage": "Gestisci",
      "okay": "OK",
      "pairedLocalNetworkBody": "{{deviceName}} si è connesso dalla tua rete locale.",
-     "pairedLoopbackBody": "{{deviceName}} si è connesso da questo computer. Revoca l’accesso se non te lo aspettavi.",
      "pairedMobileTitle": "Telefono abbinato",
-     "pairedPublicBody": "{{deviceName}} si è connesso da una rete esterna. Revoca l’accesso se non te lo aspettavi.",
      "pairedRelayBody": "{{deviceName}} si è connesso tramite Orca Relay.",
      "pairedRuntimeTitle": "Client remoto abbinato",
      "pairedTailnetBody": "{{deviceName}} si è connesso tramite Tailnet.",
-     "publicBadge": "Rete esterna",
-     "relayBadge": "Relay",
+     "publicManageBody": "{{deviceName}} si è connesso da una rete esterna. Se non te lo aspettavi, scegli Gestisci.",
      "revoke": "Revoca",
      "revokeError": "Impossibile revocare l’accesso. Apri Impostazioni per controllare i dispositivi connessi.",
-     "revokedDeviceBody": "{{deviceName}} è stato disconnesso e non può più connettersi.",
      "revokedOfferBody": "Questo link di abbinamento non può più essere usato.",
      "revokedTitle": "Accesso revocato",
-     "revoking": "Revoca in corso…",
-     "tailnetBadge": "Tailnet"
+     "revoking": "Revoca in corso…"
     },
     "MobileHero": {
      "010dddcf27": "Copia codice di associazione",
@@ -5827,10 +5844,8 @@
      "qrSignInRequired": "Accedi per creare un codice di abbinamento Relay"
     },
     "MobilePage": {
-     "255372e6e8": "Dispositivo revocato",
      "3c1f7168bb": "Codice di associazione copiato",
      "4c8bd11c1a": "Impossibile generare il codice di associazione",
-     "4e1eb5d55c": "Impossibile revocare il dispositivo",
      "6a66e38943": "Impossibile copiare il codice di associazione",
      "baea63c445": "Impossibile copiare il link",
      "diagnosticsCopyFailed": "Copia della diagnostica non riuscita",
@@ -5904,6 +5919,16 @@
        "openAppStore": "Apri App Store"
       }
      }
+    },
+    "phoneRemoval": {
+     "description": "Verrà disconnesso da Orca e non potrà più aprire i tuoi computer.",
+     "notRemoved": "Impossibile rimuovere il telefono",
+     "pairedDescription": "Non potrà connettersi finché non lo abbini di nuovo.",
+     "remove": "Rimuovi",
+     "removed": "Telefono rimosso",
+     "removedHere": "Rimosso da questo computer",
+     "stillSignedIn": "Orca non è ancora riuscito a disconnettere il telefono, che quindi può ancora aprire gli altri tuoi computer. Orca continuerà a provare.",
+     "title": "Rimuovere {{deviceName}}?"
     },
     "relayClockSkewMessage": {
      "message": "L’orologio del computer è sfasato di circa {{seconds}} secondi. Attiva l’ora automatica e riprova."
@@ -9508,14 +9533,12 @@
      "1592afcc7a": "Ancora nessun dispositivo associato. Scansiona il codice QR con l’app mobile di Orca.",
      "1b1b70279a": "Ancora nessun dispositivo associato.",
      "254a6d09e4": "Associato",
-     "2e3dd0bc29": "Dispositivo revocato",
      "310924ad2c": "Scansiona questo codice con l’app mobile di Orca. Ogni codice crea un token univoco per il dispositivo.",
      "3939fd062c": "Revocare un dispositivo lo disconnette immediatamente.",
      "5e2c7a1f84": "Mentre usi un terminale sul telefono, Orca lo ridimensiona per adattarlo allo schermo del telefono. Quando chiudi l’app o passi a un’altra, questa opzione controlla se resta alla dimensione del telefono (così gli strumenti CLI interattivi non vengono riformattati) o torna alla dimensione del desktop. Puoi sempre usare Ripristina o Ripristina tutto sul banner per ridimensionare manualmente.",
      "5f539ff331": "Dispositivi associati",
      "6436e56546": "Codice QR per l’associazione mobile",
      "711231348f": "Impossibile copiare il codice di associazione",
-     "870e1b5ca5": "Impossibile revocare il dispositivo",
      "aa1263e881": "Mantieni a dimensione telefono (predefinito)",
      "c474aa09d8": "Dopo 1 minuto",
      "codeRefreshesAutomatically": "Il codice si aggiorna automaticamente. Un codice copiato funziona per un massimo di 10 minuti.",
@@ -9540,12 +9563,14 @@
      "174f4a3c6d": "Controlla terminali e agenti dal tuo telefono.",
      "49089c92b3": "Mostra pulsante Orca Mobile",
      "682293cadf": "Mostra il pulsante Orca Mobile in alto nella barra laterale sinistra.",
+     "accountAccessNote": "I telefoni connessi al tuo account possono aprire questo computer.",
      "androidApkLabel": "APK Android",
      "b5a2ed83ff": "App Store",
      "d4f2b65f30": "Mostra la scorciatoia Orca Mobile nella barra laterale.",
      "e7a3ae8c4e": "Mobile",
      "installIntro": "Installa Orca Mobile da",
-     "installOutro": ", poi associalo qui sotto."
+     "installOutro": ", poi associalo qui sotto.",
+     "signInOutro": ", poi accedi o abbina qui sotto."
     },
     "NotificationHostToggles": {
      "machines": "Macchine",
@@ -16996,6 +17021,11 @@
         "message": "L’utilizzo di Codex si aggiorna alla prossima esecuzione di Codex."
        }
       },
+      "copilot": {
+       "cached": {
+        "label": "Utilizzo in cache"
+       }
+      },
       "cursor": {
        "expired": {
         "label": "Accesso scaduto",
@@ -18058,6 +18088,9 @@
       "cancelProvisioning": "Annulla",
       "dabd226118": "Ignora",
       "ed2a664f8b": "Impossibile creare il worktree",
+      "openInTerminal": "Apertura di {{agent}} nel Terminale",
+      "queueInChat": "Metti in coda i messaggi mentre aspetti.",
+      "switchToChat": "Passa alla chat",
       "vmProvisioningLogEmpty": "Attesa dell’output della recipe…"
      },
      "WorktreeSetupSteps": {
@@ -18858,6 +18891,11 @@
      "codexSignInCheckTimeout": "Tempo scaduto durante la verifica dello stato di accesso a Codex",
      "codexSignInStatusUnavailable": "Lo stato di accesso a Codex non è disponibile",
      "codexTemporarilyRateLimited": "L’uso di Codex è temporaneamente limitato.",
+     "copilotCachedGhMismatch": "Viene mostrato l’utilizzo di Copilot CLI memorizzato nella cache per @{{copilotLogin}}. GitHub CLI ha effettuato l’accesso come @{{ghLogin}}.",
+     "copilotCachedGhMissing": "Viene mostrato l’utilizzo di Copilot CLI memorizzato nella cache. Installa GitHub CLI e accedi per aggiornarlo.",
+     "copilotCachedGhSignedOut": "Viene mostrato l’utilizzo di Copilot CLI memorizzato nella cache. Accedi con `gh auth login` per aggiornarlo.",
+     "copilotCachedRefreshFailed": "GitHub CLI non è riuscito ad aggiornare l’utilizzo di Copilot CLI memorizzato nella cache.",
+     "copilotCachedWslGhSetup": "Viene mostrato l’utilizzo di Copilot CLI memorizzato nella cache da WSL ({{distro}}). Accedi a GitHub CLI di Windows come @{{login}} per aggiornarlo.",
      "copilotCreditsNotReadYet": "Accesso a Copilot CLI trovato, ma i crediti AI non sono ancora leggibili. Esegui un comando di Copilot CLI oppure accedi con lo stesso account tramite `gh auth login`.",
      "copilotNoLocalSignIn": "Nessun accesso a GitHub Copilot CLI trovato su questo computer — esegui `copilot login` in un terminale.",
      "copilotNoWslSignIn": "Nessun accesso a GitHub Copilot CLI trovato in WSL ({{distro}}) — esegui lì `copilot login`.",
@@ -20042,6 +20080,7 @@
     "button": "Genera",
     "cancel": "Annulla",
     "cancelRunning": "Annulla la generazione",
+    "checking": "Verifica in corso…",
     "closeAnytime": "Puoi chiudere in qualsiasi momento",
     "describe": "Descrizione dell’immagine",
     "discard": "Scarta",
@@ -20127,6 +20166,7 @@
    "mentionPaused": "In pausa",
    "mentionPlaceholder": "Chiedi qualsiasi cosa, @ per menzionare bot o file, / per i comandi",
    "mentionStateTitle": "{{name}}: {{why}}",
+   "mentionUnreachable": "Non raggiungibile",
    "nothingToReport": "Niente da segnalare"
   },
   "chatAgentSwitch": {
@@ -20504,6 +20544,7 @@
    "groupPeerTooOld": "Aggiorna Orca su {{host}} per aggiungere i suoi bot a un gruppo.",
    "groupPostFromHost": "Per scrivere in un gruppo con bot su altri computer, usa {{host}}.",
    "groupRelayedWslHost": "I bot sull’host WSL di un altro computer possono far parte di un gruppo solo con bot dello stesso host.",
+   "groupRemoteCompact": "{{name}} gira su {{host}}, quindi non può essere compattato da qui.",
    "groupRemoteUnreachable": "Impossibile raggiungere {{host}}. {{detail}}",
    "groupRemoteUnreachableRetry": "Impossibile raggiungere {{host}}. {{detail}} Invia di nuovo per riprovare.",
    "groupReplierGone": "Scegli un membro attuale in Risposte della stanza.",
@@ -21295,6 +21336,13 @@
     "thisServer": "Questo server"
    },
    "commentTextLimit": "Un commento può avere al massimo {{max}} caratteri. Accorcialo e riprova.",
+   "commentWait": {
+    "attention": "Ti aspetta nella chat",
+    "busy": "Sto finendo un’altra cosa…",
+    "compacting": "Compattazione della chat…",
+    "starting": "Avvio in corso…",
+    "working": "Sto lavorando a questo…"
+   },
    "empty": {
     "allClear": "Niente richiede la tua attenzione e niente è in esecuzione.",
     "body": "Quando {{bot}} prende in carico qualcosa per te, comparirà qui con ciò che sta facendo e ciò che gli serve da te.",
@@ -21505,6 +21553,8 @@
     "groupNoteOne": "Tutti i membri di {{groups}} possono chiedere menzionando @{{name}} in quel gruppo. Non possono scrivergli direttamente né approvare azioni.",
     "groupTag": "Gruppo",
     "groupsHeading": "Gruppi di {{service}}",
+    "hearAppsFeishu": "Per ascoltare {{names}}, attiva “Receive mentions from other bots and users” nelle <permissions>autorizzazioni di Feishu</permissions>",
+    "hearAppsLark": "Per ascoltare {{names}}, attiva “Receive mentions from other bots and users” nelle <permissions>autorizzazioni di Lark</permissions>",
     "loadFailedWithGroups": "Impossibile caricare le persone o i gruppi da {{service}}. Riprova.",
     "noMatchWithGroups": "Nessun gruppo o persona corrisponde a “{{query}}”",
     "noMatchWithGroupsDetail": "Qui compaiono i gruppi di cui {{name}} fa parte e le persone che ha visto in {{org}}.",
@@ -21762,9 +21812,7 @@
   "page": {
    "serverDownBody": "Verifica che Orca sia in esecuzione su {{host}}, poi riconnetti.",
    "serverDownTitle": "Impossibile raggiungere {{host}}",
-   "serverReconnect": "Riconnetti",
-   "serverReconnectingBody": "La connessione al server si è interrotta. Orca sta riprovando automaticamente.",
-   "serverReconnectingTitle": "Riconnessione a {{host}}"
+   "serverReconnect": "Riconnetti"
   },
   "palette": {
    "chip": "Bot",
@@ -22999,10 +23047,6 @@
    "hideBotWorkspaces": "Nascondi spazi di lavoro dei bot",
    "hideBotWorkspacesAria": "Elenca gli spazi di lavoro di un bot, creati o rilevati, solo sotto il bot e non nel suo progetto",
    "madeBy": "Creato da {{name}}",
-   "moreAgents": "Altri {{count}} agenti",
-   "moreAgents_many": "Altri {{count}} agenti",
-   "moreAgents_one": "Altro {{count}} agente",
-   "moreAgents_other": "Altri {{count}} agenti",
    "moveToProject": "Sposta nel progetto",
    "showFewer": "Mostra meno",
    "showMore": "Mostrane altri {{count}}"
@@ -25397,6 +25441,22 @@
     "thisServer": "questo server",
     "title": "{{from}} vuole scrivere a {{to}} su questo computer"
    },
+   "piGoal": {
+    "label": "Obiettivo",
+    "objectiveLabel": "Obiettivo",
+    "status": {
+     "active": "attivo",
+     "budgetLimited": "budget raggiunto",
+     "cleared": "cancellato",
+     "complete": "raggiunto",
+     "continuation": "in prosecuzione",
+     "paused": "in pausa",
+     "resumed": "ripreso"
+    },
+    "statusLabel": "Stato",
+    "tokenUsage": "{{used}} / {{budget}} token",
+    "usageLabel": "Utilizzo"
+   },
    "promptSuggestion": {
     "accept": "Accetta il suggerimento"
    },
@@ -27407,12 +27467,18 @@
     "orcaSessionIdCopyFailed": "Impossibile copiare l’ID sessione Orca",
     "orcaSessionIdTooltip": "L’ID di Orca per questo agente, distinto dall’ID di sessione della CLI dell’agente. Gli agenti lo usano per riferirsi l’un l’altro tramite Orca."
    },
+   "copyPreviousDraft": "Copia bozza precedente della chat",
+   "draftChanged": "Il riquadro o la bozza sono cambiati. Riapri il menu per riprovare.",
+   "draftCopied": "Copiati il testo della bozza e gli eventuali riferimenti a file",
+   "draftCopyFailed": "Impossibile copiare la bozza",
+   "draftRestored": "Bozza non inviata ripristinata nella chat",
    "hostFile": {
     "updateHostForOutsideFiles": "Aggiorna Orca su {{value0}} per aprire file al di fuori dei suoi spazi di lavoro"
    },
    "paste": {
     "clipboardUnpastable": "Impossibile incollare il file copiato. Prova a trascinarlo nel terminale."
-   }
+   },
+   "restoreDraft": "Ripristina bozza precedente della chat"
   },
   "toastFallbacks": {
    "baseBranchLookupFailedHelp": "Riprova, oppure seleziona un branch di base in Crea da.",
@@ -30633,10 +30699,6 @@
      "slack": "slack"
     },
     "title": "Schede domanda di Slack per i bot"
-   },
-   "threadsView": {
-    "description": "Mostra nella barra laterale le conversazioni degli agenti di tutti gli spazi di lavoro.",
-    "title": "Vista thread"
    }
   },
   "followSymlinkedDirectories": "Segui le cartelle symlink",
@@ -30674,6 +30736,7 @@
     "automation": "Eliminazione di un’automazione",
     "automationHelp": "Viene eliminata anche la sua cronologia di esecuzioni.",
     "chat": "Eliminazione di una chat",
+    "phone": "Rimozione di un telefono",
     "pinned": "Chiusura di una scheda fissata",
     "running": "Chiusura di una chat o di un terminale in esecuzione",
     "runningHelp": "Chiedi conferma prima di fermare un agente o un comando ancora in esecuzione.",
@@ -30806,6 +30869,9 @@
    "useExample": "Usa questo esempio"
   },
   "integrations": {
+   "azureDevOps": {
+    "selfHostedBaseUrlHint": "Per Azure DevOps Server self-hosted, imposta anche ORCA_AZURE_DEVOPS_API_BASE_URL."
+   },
    "gitea": {
     "configureServerUrlMessage": "I repository pubblici vengono rilevati dal loro remote git. Imposta <tokenEnv>{{tokenEnv}}</tokenEnv> e inserisci qui sotto l’URL del tuo server Gitea (o imposta <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv>) per i repository privati.",
     "envOverrideNotice": "<baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv> è impostato in questo ambiente e sostituisce l’URL salvato nelle Impostazioni.",
@@ -31020,7 +31086,6 @@
    "signedInToast": "Accesso eseguito a {{name}}",
    "stale": "Questo server è cambiato altrove. Viene mostrato com’è ora.",
    "status": {
-    "notChecked": "Non ancora controllato",
     "ready": "Connessione verificata"
    },
    "title": "Server MCP",
@@ -31470,6 +31535,27 @@
     "needNonModifier": "Premi un tasto, non solo un modificatore.",
     "stringArrayRequired": "Usa un array di stringhe."
    }
+  },
+  "sidebarSections": {
+   "botsUnavailable": "I bot sono disattivati.",
+   "customize": "Personalizza barra laterale",
+   "description": "Lascia visibile almeno una sezione.",
+   "hide": "Nascondi questa sezione",
+   "intro": {
+    "body": "Mostra solo le sezioni che usi: Progetti, Bot o la nuova vista Thread.",
+    "failed": "Impossibile salvare le impostazioni della barra laterale. Riprova.",
+    "keptDescription": "Puoi modificarle quando vuoi in Impostazioni › Aspetto.",
+    "keptTitle": "Sezioni della barra laterale salvate",
+    "laterDescription": "Puoi mostrare o nascondere le sezioni quando vuoi in Impostazioni › Aspetto.",
+    "laterTitle": "La barra laterale è rimasta com’era",
+    "notNow": "Non ora",
+    "preview": "Provala",
+    "previewBody": "La barra laterale si aggiorna mentre attivi e disattivi le sezioni. Torna indietro per annullare le modifiche.",
+    "previewTitle": "Scegli le tue sezioni",
+    "title": "Personalizza la tua barra laterale"
+   },
+   "open": "Impostazioni barra laterale",
+   "title": "Sezioni della barra laterale"
   },
   "sourceControl": {
    "actionLabel": {
@@ -31942,6 +32028,7 @@
    "fullPageView": "Questa pagina non ha una riga nella barra laterale",
    "label": "Mostra corrente",
    "noWorkspace": "Non c’è niente di aperto",
+   "projectsHidden": "Mostra Progetti per visualizzare questo spazio di lavoro",
    "renameBotPage": "La pagina di un bot o di un gruppo non è un worktree. Per rinominarla, usa Rinomina nel menu della sua riga.",
    "renameUnlisted": "Questo spazio di lavoro al momento non è elencato nella barra laterale, quindi non può essere rinominato da lì."
   },
@@ -32122,6 +32209,7 @@
    "updateHost": "Aggiorna Orca su {{host}} per cambiare branch da qui."
   },
   "createReviewFailure": {
+   "authRequiredAzureDevOps": "Azure DevOps non è autenticato. Passo successivo: imposta ORCA_AZURE_DEVOPS_TOKEN in questo ambiente (e ORCA_AZURE_DEVOPS_API_BASE_URL per i server self-hosted).",
    "authRequiredBitbucket": "Bitbucket non è autenticato. Passo successivo: connetti Bitbucket in Impostazioni > Integrazioni, oppure imposta ORCA_BITBUCKET_* in questo ambiente.",
    "authRequiredCommand": "{{providerName}} non è autenticato. Passo successivo: esegui {{command}} in questo ambiente.",
    "authRequiredGitea": "Gitea non è autenticato. Passo successivo: imposta ORCA_GITEA_TOKEN e l’URL del tuo server Gitea in Impostazioni > Integrazioni (o ORCA_GITEA_API_BASE_URL) in questo ambiente.",
@@ -32150,6 +32238,7 @@
    "repositoryNotFound": "{{providerName}} non ha trovato il repository. Verifica che la credenziale abbia accesso in scrittura.",
    "reviewLookupUnavailable": "Orca non è riuscito a confermare se questo branch ha già {{reviewLabel}}. Riprova quando la ricerca su {{providerName}} andrà a buon fine.",
    "sameBaseBranch": "scegli un branch di base diverso prima di creare {{reviewLabel}}.",
+   "signInHintAzureDevOps": "Imposta ORCA_AZURE_DEVOPS_TOKEN (e ORCA_AZURE_DEVOPS_API_BASE_URL per i server self-hosted)",
    "signInHintBitbucket": "Connetti Bitbucket in Impostazioni > Integrazioni",
    "signInHintCommand": "Esegui {{command}} in questo ambiente",
    "signInHintGitea": "Imposta ORCA_GITEA_TOKEN e l’URL del tuo server Gitea in Impostazioni > Integrazioni",
@@ -32818,7 +32907,11 @@
    "tryAgain": "Riprova"
   },
   "paneMove": {
-   "failed": "Impossibile spostare il riquadro in una nuova scheda."
+   "draftsUnavailable": "Questo riquadro può essere spostato solo dopo che Orca ha caricato le bozze di chat salvate.",
+   "failed": "Impossibile spostare il riquadro in una nuova scheda.",
+   "pending": "Spostamento del riquadro… L’input è in pausa.",
+   "toTabFailed": "Impossibile spostare il riquadro in questa scheda.",
+   "unconfirmed": "Orca non è riuscito a confermare lo spostamento del riquadro. Controlla le schede prima di riprovare."
   },
   "paneTopBanner": {
    "dismiss": "Ignora",
@@ -32881,13 +32974,15 @@
   "findAll": "Cerca in tutte le sessioni",
   "findOlder": "Cercare in tutta la cronologia delle sessioni?",
   "findOlderDescription": "Questo thread non era tra i risultati recenti. Cercare in tutte le sessioni del suo host potrebbe richiedere del tempo.",
+  "finished": "L’agente ha finito",
+  "finishedUnread": "L’agente ha finito · Non letto",
   "home": "Home",
   "homeError": "Impossibile aprire Home.",
   "host": "Home non è disponibile su questo host. Avvia invece in uno spazio di lavoro aperto.",
   "loading": "Attendi il caricamento delle impostazioni e riprova.",
   "location": "Nuovo thread in…",
-  "markDone": "Segna come completato",
   "missing": "Questa conversazione non è disponibile nella cronologia delle sessioni.",
+  "moveToDone": "Sposta in Completato",
   "moved": "L’host dello spazio di lavoro è cambiato. Riprova.",
   "new": "Nuovo thread",
   "noAgent": "Scegli un agente predefinito disponibile nelle Impostazioni per avviare un thread.",
