@@ -441,6 +441,7 @@
   "accessContextExpires": "Richiesta di accesso · {{source}} · Scade tra {{left}}",
   "accessRequest": "{{name}} ha chiesto l’accesso",
   "caughtUp": "Sei in pari con tutto",
+  "caughtUpDetail": "Le notifiche degli agenti compaiono qui.",
   "clear": "Cancella",
   "clearFilters": "Cancella filtri",
   "clearSearch": "Cancella ricerca",
@@ -9069,7 +9070,8 @@
      "cancel": "Continua a pulire",
      "confirm": "Interrompi pulizia",
      "description": "La VM potrebbe restare in esecuzione e generare costi. Puoi riprovare la pulizia più tardi.",
-     "stopping": "Interruzione in corso…"
+     "stopping": "Interruzione in corso…",
+     "title": "Interrompere la pulizia di {{name}}?"
     },
     "EphemeralVmRecipeRow": {
      "envExposedAll": "Gli script vengono eseguiti su questo computer con l’intero ambiente, inclusi {{names}}. Imposta passEnv nella ricetta per passare solo ciò che serve.",
@@ -19782,6 +19784,7 @@
    "unevaluableSchedule": "Orca non è riuscito a valutare questa automazione e ha saltato questa esecuzione.",
    "watchTimedOut": "Orca ha smesso di monitorare questa esecuzione dopo 6 ore senza un segnale di completamento.",
    "workspaceHostAmbiguous": "Lo spazio di lavoro dell’automazione si estende su più host, quindi Orca non può stabilire su quale eseguirla.",
+   "wslBridgeOffline": "I progetti in {{distro}} aperti da Windows sono offline. Spostali sull’host {{distro}} o rimuovili da Orca. Se {{distro}} usa WSL 1, prima convertila: {{command}}",
    "wslBridgeOfflineDrive": "I progetti dei dischi di Windows aperti tramite {{distro}} sono offline. Aprili nel percorso del loro disco di Windows, oppure rimuovili da Orca.",
    "wslDistroStopped": "La distro WSL {{distro}} è ferma, quindi questa esecuzione pianificata non l’ha avviata. Avvia la distro oppure usa Esegui ora; le esecuzioni successive proseguono finché è in funzione.",
    "wslMoveInProgress": "Il progetto di questa automazione è in corso di spostamento sul suo host WSL, quindi Orca ha saltato questa esecuzione. Le esecuzioni riprenderanno al termine dello spostamento.",
@@ -25758,6 +25761,8 @@
    "signInNotice": {
     "notSent": "Non inviato: {{agent}} non ha effettuato l’accesso.",
     "notSignedIn": "{{agent}} non ha effettuato l’accesso.",
+    "notSignedInNextAccount": "{{account}} è disconnesso. Il tuo prossimo messaggio userà {{nextAccount}}.",
+    "notSignedInOnAccount": "{{account}} è disconnesso.",
     "notSignedInOnHost": "{{agent}} non ha effettuato l’accesso su {{host}}.",
     "opensAntigravitySettings": "Apre Impostazioni → Account → Antigravity",
     "runsCommand": "Esegue {{command}} in un terminale",
@@ -29836,7 +29841,8 @@
  "runtime": {
   "compat": {
    "clientTooOld": "Questo client Orca è troppo vecchio per il server selezionato. Aggiorna Orca su questo computer. Protocollo del client {{clientProtocol}}, il server richiede il protocollo client {{requiredProtocol}}.",
-   "compatible": "Client e server del runtime sono compatibili."
+   "compatible": "Client e server del runtime sono compatibili.",
+   "serverTooOld": "Questa app richiede una versione più recente di Orca su {{host}}. Su quel computer, apri orca.dev/download e installa Orca sopra la versione precedente. Nel frattempo, ciò che è in esecuzione lì continua a funzionare."
   },
   "health": {
    "asleep": "In sospensione",
@@ -32505,6 +32511,7 @@
    "fullPageView": "Questa pagina non ha una riga nella barra laterale",
    "label": "Mostra corrente",
    "noWorkspace": "Non c’è niente di aperto",
+   "projectsHidden": "Mostra la sezione {{section}} per visualizzare questo spazio di lavoro",
    "renameBotPage": "La pagina di un bot o di un gruppo non è un worktree. Per rinominarla, usa Rinomina nel menu della sua riga.",
    "renameUnlisted": "Questo spazio di lavoro al momento non è elencato nella barra laterale, quindi non può essere rinominato da lì."
   },
@@ -34681,6 +34688,7 @@
    "openOnDrive": "Apri in {{drivePath}}…",
    "openSettings": "Apri le impostazioni degli host WSL",
    "pausedWhy": "Orca non apre più i progetti WSL da Windows e gli spostamenti sugli host WSL sono per ora sospesi. Puoi rimuovere questo progetto da Orca. I tuoi file restano dove sono.",
+   "refusal": "I progetti in {{distro}} aperti da Windows sono offline. Spostali sull’host {{distro}} o rimuovili da Orca. Se {{distro}} usa WSL 1, prima convertila: {{command}}",
    "refusalPaired": "I progetti in {{distro}} aperti da Windows su un altro computer sono offline. Su quel computer, spostali sull’host {{distro}}, oppure rimuovili da Orca. Se {{distro}} usa WSL 1, prima convertila lì: {{command}}",
    "remove": "Rimuovi da Orca…",
    "restart": "Riavvia Orca",
